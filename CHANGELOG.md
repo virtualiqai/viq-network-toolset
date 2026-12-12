@@ -264,7 +264,7 @@ This release consolidates ~15 iterative beta builds (v2.6.2 through v2.6.16) int
 - **Listener Host dropdown** — a Wireshark-style interface picker. The SCP/SFTP page enumerates every live IPv4 interface (Wi-Fi, Ethernet, USB tether, VPN tunnel, bridge) and lets you pick which one(s) to bind on. Port forwarding rules are installed only on the selected interface, so an active corporate VPN tunnel isn't accidentally exposed.
 - **Native folder picker** for the Root Directory field (`📂 Browse…` button opens macOS's standard Finder folder-selection dialog). Plus a "Quick pick" dropdown for common paths (`~/Documents/VIQ-SFTP-Root`, `~/Downloads`, etc.). The text input still accepts any absolute path manually.
 - **Default Root Directory** moved from inside the .app bundle to `~/Documents/VIQ-SFTP-Root` so files survive reinstalls and aren't hidden inside the application package.
-- "Forwarding port 22 → 2222 on: en0 (10.93.139.213)" status line surfaces which interface is actually forwarded, so you don't have to drop to `sudo pfctl -s nat` to check.
+- "Forwarding port 22 → 2222 on: en0 (192.0.2.10)" status line surfaces which interface is actually forwarded, so you don't have to drop to `sudo pfctl -s nat` to check.
 
 ### 🔎 Config Audit
 
