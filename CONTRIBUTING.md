@@ -83,7 +83,6 @@ For general questions or usage help:
 
 - **GitHub Discussions** *(if enabled)* — for community Q&A
 - **Email:** info@virtualiqai.com — for direct support questions
-- **LinkedIn:** [linkedin.com/in/kash-muhammad](https://www.linkedin.com/in/kash-muhammad/)
 
 ---
 
@@ -109,7 +108,6 @@ This project values respectful, professional collaboration. Be kind, be technica
 
 **Muhammad Kashif / Virtual IQ AI LLC**
 - 📧 Email: info@virtualiqai.com
-- 🔗 LinkedIn: [linkedin.com/in/kash-muhammad](https://www.linkedin.com/in/kash-muhammad/)
 - 🐙 GitHub: [github.com/virtualiqai](https://github.com/virtualiqai)
 
 ---
